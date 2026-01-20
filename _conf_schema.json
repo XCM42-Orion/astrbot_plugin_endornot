@@ -1,0 +1,8 @@
+{
+  "model_provider_id": {
+    "description": "小参数模型提供商 ID",
+    "type": "string",
+    "hint": "请选择已在 AstrBot 中配置好的模型提供商 ID",
+    "_special": "select_provider"
+  }
+}
